@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    ERROR LOG (PART 1 ):
+    Error 1 (Line 8): .banner had "position: static;" instead of "position: relative;", causing .banner-text (position: absolute) to center against the viewport instead of the banner image.
+    Error 2 (Line 12): .banner-text used solid "background-color: rgb(0, 0, 0);" instead of semi-transparent "rgba(0, 0, 0, 0.6);".
+    Error 3 (Line 39): document.getElementsByClassName("slides") searched for plural "slides", while the HTML class is singular "slide".
+    Error 4 (Line 45): slides[slideIndex] caused an out-of-bounds TypeError on the last slide because arrays are 0-indexed (should be slides[slideIndex - 1]).
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing the function reference setTimeout(showSlides, 3000), causing infinite recursion.
+    Error 6 (Line 51): document.getElementById("Join") used a capital "J", whereas the button ID in HTML is lowercase id="join".
+    Error 7 (Line 52): Condition "if (progress <= 100)" allowed progress to reach 110% (should be "if (progress < 100)").
+    Error 8 (Line 54): document.getElementById("bar").style.width = progress; lacked the "%" CSS unit (should be progress + "%").
+    Error 9 (Line 58): document.querySelector("collapsible") missed the leading dot for a class selector (should be ".collapsible").
+    Error 10 (Line 61): "if (panel.style.display = 'block')" used single "=" assignment instead of comparison "===", and failed to check initial computed state.
+    -->
+
+    <!-- Fixed Side Navigation Bar -->
+    <nav class="sidenav">
+        <a href="#banner-sec">Banner</a>
+        <a href="#gallery-sec">Gallery</a>
+        <a href="#register-sec">Registration</a>
+        <a href="#faq-sec">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+        <!-- Banner Section with Transparent Overlay Text -->
+        <header id="banner-sec" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </header>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="gallery-sec" class="section-box">
+            <h2>Event Highlights</h2>
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer Registration Progress Section -->
+        <section id="register-sec" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" class="status-text"></p>
+            <div class="btn-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset">Reset</button>
+            </div>
+        </section>
+
+        <!-- Collapsible FAQ Section (3 Independent Items) -->
+        <section id="faq-sec" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should volunteers bring?</button>
+            <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable covered shoes.</p></div>
+
+            <button type="button" class="collapsible">Will e-certificates and merit points be provided?</button>
+            <div class="content"><p>Yes, all registered participants who complete the event will receive official UMT merit points and an e-certificate.</p></div>
+        </section>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>

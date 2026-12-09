@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Font Awesome for social media icons & external CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- 2. Fixed Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Wrapper -->
+    <div class="main">
+        <!-- 1. Full-Width Banner with Semi-Transparent Text Overlay -->
+        <header class="banner">
+            <div class="banner-overlay">
+                <h1>KampusFit Student Club</h1>
+                <p>Train Smart, Stay Strong, Build Campus Energy Together.</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="card-box">
+            <h2>About KampusFit</h2>
+            <p>KampusFit is UMT's student fitness and wellness community. Whether you are a beginner or an experienced athlete, we offer weekly group workouts, cardio sessions, strength training, and outdoor fun runs tailored to student schedules.</p>
+        </section>
+
+        <!-- 3. Coach Profile Card Section -->
+        <section id="coach" class="card-box">
+            <h2>Meet Your Coach</h2>
+            <div class="profile-card">
+                <img src="coach1.jpeg" alt="Head Coach" class="round-avatar">
+                <h3>Coach Irfan Rahman</h3>
+                <p class="coach-title">Certified Strength &amp; Conditioning Trainer</p>
+                <p class="coach-desc">5+ years helping university students build sustainable fitness habits and injury-free strength.</p>
+                <div class="social-links">
+                    <a href="#coach" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#coach" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#coach" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <button type="button" class="contact-btn" onclick="alert('Contact Coach I.R at ir.fit@umt.edu.my')">Contact</button>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Join Section: Progress Bar + Form on Image -->
+        <section id="join" class="join-bg">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Dynamic Form Completion Progress Bar (25% per field) -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="formProgress">0%</div>
+                </div>
+                <p id="readyMsg" class="ready-text"></p>
+
+                <!-- Membership Sign-Up Form -->
+                <form id="memberForm" onsubmit="return submitMembership(event)">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" class="track-field" placeholder="Enter your full name" required>
+
+                    <label for="email">E-mail Address</label>
+                    <input type="email" id="email" class="track-field" placeholder="Enter your e-mail" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" class="track-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="Cardio & HIIT">Cardio &amp; HIIT</option>
+                        <option value="Strength Training">Strength Training</option>
+                        <option value="Badminton & Futsal">Badminton &amp; Futsal</option>
+                        <option value="Campus Fun Run">Campus Fun Run</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
