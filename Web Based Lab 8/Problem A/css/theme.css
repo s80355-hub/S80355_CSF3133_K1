@@ -1,0 +1,149 @@
+/* Pantai Permai Resort - Custom Bootstrap 5 Theme */
+
+/* 1. Bootstrap Variable Overrides 7 resort Palette */
+:root {
+    --brand: #0E7490;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+    --brand-accent-hover: #E0A230;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: 'Inter', Arial, sans-serif;
+}
+
+/* 2. Typography */
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* 3. Navigation Bar */
+.custom-navbar {
+    background-color: var(--brand);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.custom-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 0.35rem;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+.custom-navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom-color: var(--brand-accent);
+}
+
+/* 4. Custom Branded Button */
+.btn-accent {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    border: none;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background-color: var(--brand-accent-hover);
+    color: #072933;
+}
+
+/* 5. Hero Carousel Slides (background-size: cover) */
+.hero-slide {
+    min-height: 490px;
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 1rem;
+}
+
+.slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.slide-2 {
+  background-image: linear-gradient(135deg, #115E59 0%, #0B3C49 100%);
+}
+
+.slide-3 {
+  background-image: linear-gradient(135deg, #0284C7 0%, #0B3C49 100%);
+}
+
+.hero-text {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* 6. Section Headings & Backgrounds */
+.section-heading {
+  color: var(--brand-dark);
+}
+
+.accent-bar {
+  width: 65px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* 7. Room Cards */
+.room-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.featured-room {
+  border: 2px solid var(--brand);
+}
+
+.room-banner {
+  height: 165px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-bg-1 {
+  background-image: linear-gradient(135deg, #7CC4D6 0%, #0E7490 100%);
+}
+
+.room-bg-2 {
+  background-image: linear-gradient(135deg, #EAB348 0%, #0E7490 100%);
+}
+
+.room-bg-3 {
+  background-image: linear-gradient(135deg, #A3CBD6 0%, #164E63 100%);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+/* 8. Footer */
+.footer-section {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
