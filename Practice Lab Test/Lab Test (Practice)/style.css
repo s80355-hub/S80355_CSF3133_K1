@@ -1,0 +1,149 @@
+/* UMT Tech Week Website */
+
+/* 1. Fonts and Colours */
+:root{
+    --tw-navy: #141E46;
+    --tw-blue: #274494;
+    --tw-gold: #FBBF24;
+    --tw-gold-hover: #F59E0B;
+    --tw-bg-: #F4F6FA;
+ }
+
+ body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: var(--tw-bg);
+    color: #7b8391;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+ }
+
+ main {
+    flex: 1;
+ }
+
+ h1, h2, h3, navbar-brand {
+    font-family: 'Poppins', sans-serif;
+ }
+
+ /* 2. Navigation Bar*/
+ .custom-navbar {
+    background-color: var(--tw-navy);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+ }
+
+ .custom-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+ }
+
+ .custom-navbar .nav-link:hover {
+    color: #FFFFFF;
+ }
+
+ .custom-navbar .nav-link.active {
+    color: var(--tw-gold);
+    border-bottom-color: var(--tw-gold);
+ }
+
+ /* 3. Page Header */
+ .page-header {
+    background: linear-gradient(135deg, var(--tw-navy) 0%, var(--tw-blue) 100%);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 3.5rem 1rem;
+ }
+
+ /* 4. Home Hero Section & Overlay Text */
+ .hero-section {
+    position: relative;
+    width: 100;
+    overflow: hidden;
+    background-color: var(--tw-navy);
+ }
+
+ .hero-img {
+    width: 100%;
+    min-height: 430px;
+    max-height: 560px;
+    object-fit: cover;
+    display: block;
+ }
+
+ .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(16, 25, 62, 0.92) 0%, rgba(16, 25, 62, 0.65) 55%, rgba(16, 25, 62, 0.15)100%);
+    display: flex;
+    align-items: center;
+ }
+
+ .hero-content {
+    max-width: 560px;
+    color:#FFFFFF;
+    text-align: left;
+ }
+
+ .hero-tagline {
+    color: var(--tw-gold);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+ }
+
+ /* 5. Hover effects & Brand Buttons */
+ .btn-gold {
+  background-color: var(--tw-gold);
+  color: var(--tw-navy);
+  border: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  background-color: var(--tw-gold-hover);
+  color: #0F172A;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(251, 191, 36, 0.35);
+}
+
+.hover-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(20, 30, 70, 0.12);
+}
+
+/* 6. Footer */
+footer {
+  background-color: var(--tw-navy);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 1.75rem 1rem;
+  margin-top: auto;
+}
+
+footer a.footer-email {
+  color: var(--tw-gold);
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+footer a.footer-email:hover {
+  color: #FDE68A;
+}
+
+/* Responsive for narrow/mobile screens */
+@media (max-width: 576px) {
+  .hero-img {
+    min-height: 360px;
+  }
+  .hero-overlay {
+    background: rgba(16, 25, 62, 0.82);
+  }
+}
